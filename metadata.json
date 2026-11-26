@@ -1,0 +1,10 @@
+{
+  "name": "IRONPULSE — Gym Trainer Manager",
+  "description": "Premium gym trainer management platform for clients, fees, WhatsApp reminders, QR attendance, and athletic performance tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
